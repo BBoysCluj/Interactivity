@@ -3,7 +3,7 @@
 
 
     "require": {
-        "psy/psysh": "^0.7.2",
+        "psy/psysh": "^0.11.23",
         "php-unit-conversion/php-unit-conversion": "^1.2",
         "atk4/ui": "^2.0"
     },
